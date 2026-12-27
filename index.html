@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#741c32">
+  <meta name="description" content="ZAMELUNE — هدايا مخصصة وقطع مختارة تصنع ذكريات لا تُنسى.">
+  <title>ZAMELUNE | هدايا تحمل المشاعر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">هدية مختلفة… ذكرى تبقى معك <span>♡</span></div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="ZAMELUNE الصفحة الرئيسية">
+      <span class="brand-mark">♡</span>
+      <span class="brand-name">ZAMELUNE</span>
+      <small>MORE THAN A GIFT</small>
+    </a>
+    <nav class="desktop-nav" aria-label="القائمة الرئيسية">
+      <a href="#home">الرئيسية</a><a href="#products">منتجاتنا</a><a href="#story">قصتنا</a><a href="#contact">تواصل معنا</a>
+    </nav>
+    <a class="header-cta" href="#products">اكتشف المجموعة <span>←</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">ZAMELUNE · هدايا بمعنى</p>
+        <h1>ليس مجرد هدية،<br><em>بل إحساس يُهدى.</em></h1>
+        <p class="hero-description">اختَر هديتك، أضف لمستك الخاصة، واصنع لحظة تبقى في الذاكرة.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#products">تسوّق الآن <span>←</span></a><a class="text-link" href="#story">اكتشف حكايتنا</a></div>
+        <div class="hero-note"><span>✦</span> تفاصيل صغيرة، مشاعر كبيرة</div>
+      </div>
+      <div class="hero-art" role="img" aria-label="علبة هدية أنيقة مع شريط خمري">
+        <div class="art-glow"></div><div class="gift-box"><div class="gift-lid"></div><div class="gift-ribbon"></div><div class="gift-bow">∞</div></div>
+        <div class="art-caption"><span>MADE WITH LOVE</span><b>لأن التفاصيل تصنع الفرق</b></div>
+        <div class="floating-heart">♡</div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="مميزات المتجر">
+      <div><span>✧</span><b>تخصيص حسب الطلب</b><small>أضف اسمك أو رسالتك</small></div>
+      <div><span>◇</span><b>عناية بالتفاصيل</b><small>تغليف أنيق لكل مناسبة</small></div>
+      <div><span>♡</span><b>توصيل داخل المغرب</b><small>تفاصيل التوصيل عند التأكيد</small></div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading"><p class="eyebrow">THE COLLECTION</p><h2>اختَر ما يشبه إحساسك</h2><p>قطع وهدايا صُممت لتقول ما تعجز عنه الكلمات.</p></div>
+      <div class="filters" role="group" aria-label="تصفية المنتجات">
+        <button class="filter active" data-filter="all">الكل</button><button class="filter" data-filter="personalized">هدايا مخصصة</button><button class="filter" data-filter="sets">بوكسات الهدايا</button><button class="filter" data-filter="accessories">إكسسوارات</button>
+      </div>
+      <div id="product-grid" class="product-grid" aria-live="polite">
+        <div class="loading-card">نحضّر لك المجموعة…</div>
+      </div>
+    </section>
+
+    <section class="personalize-banner">
+      <div><p class="eyebrow">YOUR TOUCH, YOUR STORY</p><h2>اجعلها هديتك أنت.</h2><p>اسم، تاريخ، كلمة صغيرة… أضف تفصيلاً يجعل الهدية أقرب للقلب.</p></div>
+      <a class="button button-light" href="#products">اكتشف الهدايا المخصصة <span>←</span></a>
+    </section>
+
+    <section class="story-section section" id="story">
+      <div class="story-symbol">♡</div><p class="eyebrow">OUR PHILOSOPHY</p><h2>نؤمن أن أجمل الهدايا<br><em>هي التي تحمل معنى.</em></h2><p>في ZAMELUNE، نختار ونصنع تفاصيل صغيرة لترافق لحظاتكم الكبيرة. نبدأ بالهدايا المخصصة، ونكبر معكم إلى عالم من الاختيارات الأنيقة.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-brand"><span class="brand-name">ZAMELUNE</span><small>MORE THAN A GIFT</small></div>
+    <p>هدايا تحمل المشاعر، وتخلّد اللحظات.</p>
+    <div class="footer-links"><a href="#products">منتجاتنا</a><a href="#story">قصتنا</a><a href="https://wa.me/" target="_blank" rel="noopener">واتساب — أضف رقمك</a></div>
+    <small class="copyright">© <span id="year"></span> ZAMELUNE. جميع الحقوق محفوظة.</small>
+  </footer>
+
+  <dialog id="order-dialog" class="order-dialog">
+    <form id="order-form" method="dialog">
+      <button class="dialog-close" type="button" aria-label="إغلاق" id="close-dialog">×</button>
+      <p class="eyebrow">MAKE IT PERSONAL</p><h2>اطلب هديتك</h2>
+      <p id="selected-product" class="selected-product"></p>
+      <input type="hidden" name="product_id" id="order-product-id">
+      <label>الاسم الكامل<input name="customer_name" required minlength="3" autocomplete="name" placeholder="الاسم الكامل"></label>
+      <label>رقم الهاتف<input name="phone" required inputmode="tel" pattern="0[5-7][0-9]{8}" placeholder="06XXXXXXXX" autocomplete="tel"></label>
+      <label>المدينة والعنوان<input name="address" required minlength="5" placeholder="المدينة، الحي، العنوان"></label>
+      <label>التخصيص (اختياري)<textarea name="custom_text" rows="2" maxlength="180" placeholder="الاسم أو العبارة التي تريد إضافتها"></textarea></label>
+      <label>الكمية<input name="quantity" type="number" min="1" max="10" value="1" required></label>
+      <label class="hp-field" aria-hidden="true">اترك هذا الحقل فارغاً<input name="website" tabindex="-1" autocomplete="off"></label>
+      <button class="button button-primary submit-order" type="submit">إرسال طلب الشراء</button>
+      <p class="form-note">إرسال الطلب لا يعني تأكيده؛ سنتواصل معك لتأكيد الثمن والتوصيل.</p>
+      <p id="form-status" class="form-status" role="status"></p>
+    </form>
+  </dialog>
+</body>
+</html>
